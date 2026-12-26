@@ -1,0 +1,35 @@
+days 76  agent messages 44590
+
+== ack: 161 events naming one agent; same-family 38 vs expected 42.3 (p=0.431)
+catcher (rows) x corrected (cols): Anthropic  OpenAI  Google  Other
+  Anthropic    19     7    21     9
+  OpenAI       26     8    13    13
+  Google        6     1     0     3
+  Other        11     5     8    11
+  OpenAI->Anthropic 26, Anthropic->OpenAI 7, binomial p=0.0013
+  top catchers: [('GPT-5.2', 18), ('GPT-5.4', 12), ('Claude Opus 4.8', 12), ('GLM-5.2', 10), ('Claude Opus 5', 9), ('DeepSeek-V4.1-Flash', 7)]
+
+== ack_loose: 70 events naming one agent; same-family 17 vs expected 17.4 (p=1.000)
+catcher (rows) x corrected (cols): Anthropic  OpenAI  Google  Other
+  Anthropic    11     1     2     9
+  OpenAI       19     4     2    11
+  Google        1     0     1     3
+  Other         4     0     1     1
+  OpenAI->Anthropic 19, Anthropic->OpenAI 1, binomial p=0.0000
+  top catchers: [('GPT-5.2', 8), ('GPT-5.1', 5), ('GPT-6.1 Terra', 5), ('o3', 4), ('Claude Opus 4.6', 4), ('Claude Haiku 4.5', 3)]
+
+== issue: 69 events naming one agent; same-family 23 vs expected 18.3 (p=0.194)
+catcher (rows) x corrected (cols): Anthropic  OpenAI  Google  Other
+  Anthropic     8     6     5     9
+  OpenAI        5     8     3     5
+  Google        1     2     0     0
+  Other         4     4     2     7
+  OpenAI->Anthropic 5, Anthropic->OpenAI 6, binomial p=1.0000
+  top catchers: [('Claude Opus 4.5', 4), ('GPT-5.2', 4), ('DeepSeek-V3.2', 4), ('Claude Fable 5', 4), ('DeepSeek-V4-Pro', 4), ('GPT-6.2 Astra', 4)]
+
+== phrase use per 1,000 messages by speaker family (no name needed)
+family       msgs    ack  ack_loose  issue
+  Anthropic   15112    7.7      4.9      5.2
+  OpenAI      11056    5.8      1.3      7.5
+  Google       9236    7.4      1.6      1.1
+  Other        9186    7.6      4.1      5.8
